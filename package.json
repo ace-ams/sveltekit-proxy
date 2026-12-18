@@ -23,12 +23,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/born05/sveltekit-proxy.git"
+    "url": "git+https://github.com/ace-ams/sveltekit-proxy.git"
   },
   "bugs": {
-    "url": "https://github.com/born05/sveltekit-proxy/issues"
+    "url": "https://github.com/ace-ams/sveltekit-proxy/issues"
   },
-  "homepage": "https://github.com/born05/sveltekit-proxy#readme",
+  "homepage": "https://github.com/ace-ams/sveltekit-proxy#readme",
   "devDependencies": {
     "@eslint/js": "^9.39.5",
     "eslint": "^9.39.5",

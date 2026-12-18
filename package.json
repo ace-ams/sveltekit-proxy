@@ -30,8 +30,10 @@
   },
   "homepage": "https://github.com/born05/sveltekit-proxy#readme",
   "devDependencies": {
-    "eslint": "^8.50.0",
-    "eslint-config-prettier": "^9.0.0",
-    "prettier": "^3.0.3"
+    "@eslint/js": "^9.39.5",
+    "eslint": "^9.39.5",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^16.5.0",
+    "prettier": "^3.10.3"
   }
 }

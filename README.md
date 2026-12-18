@@ -2,10 +2,16 @@
 
 A simple way to proxy paths from SvelteKit to a different server.
 
+> **Moved from `@born05/sveltekit-proxy`.** Version 1.2.0 and later are published as `@ace-ams/sveltekit-proxy`. To migrate, replace the package name in `package.json` and the import path; the API is unchanged.
+>
+> ```
+> npm uninstall @born05/sveltekit-proxy && npm i -D @ace-ams/sveltekit-proxy
+> ```
+
 Install:
 
 ```
-npm i -D @born05/sveltekit-proxy
+npm i -D @ace-ams/sveltekit-proxy
 ```
 
 Example usage:
@@ -13,7 +19,7 @@ Example usage:
 ```ts
 import { sequence } from '@sveltejs/kit/hooks';
 import type { Handle } from '@sveltejs/kit';
-import { proxyHandle } from '@born05/sveltekit-proxy';
+import { proxyHandle } from '@ace-ams/sveltekit-proxy';
 
 const svelteHandle: Handle = async ({ event, resolve }) => {
   const response = await resolve(event);
